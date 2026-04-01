@@ -1,0 +1,1 @@
+export default function Shop() { return <div style={{padding:40}}>Shop coming soon…</div> }

@@ -1,0 +1,1 @@
+export default function Checkout() { return <div style={{padding:40}}>Checkout coming soon…</div> }

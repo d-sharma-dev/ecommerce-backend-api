@@ -1,0 +1,1 @@
+export default function MyOrders() { return <div style={{padding:40}}>My orders coming soon…</div> }

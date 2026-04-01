@@ -1,0 +1,1 @@
+export default function ProductDetail() { return <div style={{padding:40}}>Product detail coming soon…</div> }
